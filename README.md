@@ -22,5 +22,5 @@ All commands use `//cutsceneinfo`, `//csinfo`, or `//csi`:
 ## How It Works
 
 - Listens for incoming NPC interaction/cutscene packets (`0x032`, `0x033`, `0x034`) and zone-in cutscene packets (`0x00A`).
-- Matches `(Zone, Menu ID)` against `data/events.lua` (generated from `tools/build_events.py` using Chronicle's `progress/` dataset).
+- Matches `(Zone, Menu ID)` against `data/events.lua` (compiled from Chronicle's `progress/` dataset).
 - Updates on chained events and hides automatically when leaving event status (`status == 4`).
