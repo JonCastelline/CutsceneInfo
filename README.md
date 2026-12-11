@@ -16,7 +16,9 @@ All commands use `//cutsceneinfo`, `//csinfo`, or `//csi`:
 
 - `//csi test` — Show a sample overlay so you can preview and drag it to your preferred corner.
 - `//csi hide` — Hide the overlay.
-- `//csi unknown` — Toggle displaying unmapped `(Zone, Menu ID)` events (useful for debugging or finding missing entries).
+- `//csi last` — Re-display the last seen `(Zone, Menu ID)` event (even if unmapped).
+- `//csi unknown` — Toggle displaying unmapped `(Zone, Menu ID)` events (also updates immediately if mid-cutscene).
+- `//csi log` — Toggle logging unmapped `(Zone, Menu ID)` events to `unknown_events.log` (enabled by default).
 - `//csi pos <x> <y>` — Set the overlay position and save it.
 
 ## How It Works
